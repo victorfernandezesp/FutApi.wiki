@@ -3,4 +3,4 @@ Proyecto Integrado _FutApi_ del <abbr title="Ciclo Formativo de Grado Superior">
 [@Víctor Fernández España](https://github.com/victorfernandezesp) [@Javier Postigo Arévalo](https://github.com/JavierPA3)
 
 
-![Logo](./img/iconotopmenu.png)
+![Logo](./img/3.png)
