@@ -4,7 +4,7 @@
 
 Traducción de las 124 columnas del Dataset:
 
-  "Rk": "Rango",
+  "Rk": "Identificador del jugador",
 
   "Player": "Nombre del Jugador",
 
