@@ -22,7 +22,8 @@
       3. Conclusión
 4. [Plan de trabajo](4_Plan_Trabajo)
 5. [Diseño](5_Diseno)
-   1. **Por hacer **
+   1. Diseño general7
+   2. Diseño detallado de los componentes
 6. [Implantación](6Doc_Implantacion)
 7. [Recursos](7Doc_Recursos)
    1. Herramientas hardware
