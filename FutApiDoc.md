@@ -12,9 +12,8 @@
 
 1. [Introducción](1_Introduccion)
 2. [Objetivos y requisitos del proyecto](2_Objetivos_Y_Requisitos)
-   
-   1.Objetivos
-   2.Requisitos
+   1. Objetivos
+   2. Requisitos
 3. [Estudio previo](3_Estudio_Previo)
    1. Estado actual
    2. Estudio de soluciones existentes
