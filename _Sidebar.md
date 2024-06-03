@@ -11,6 +11,6 @@
    * [Recursos](7_Recursos)
    * [Conclusiones](8_Conclusiones)
    * [Referencias / bibliografía](9_Referencias_Bibliografia)
-   * [Anexo](10_Anexo.md)
+   * [Anexo](https://github.com/victorfernandezesp/FutApi/wiki/10_Anexo)
 3. [Manual de Despliegue/Instalación](Manual_Despliegue)
 4. [Manual de Usuario](Manual_Usuario)
