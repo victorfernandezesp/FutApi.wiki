@@ -11,6 +11,6 @@
    * [Recursos](7_Recursos)
    * [Conclusiones](8_Conclusiones)
    * [Referencias / bibliografía](9_Referencias_Bibliografia)
-   * [Anexos](10_Anexo.md)
+   * [Anexo](10_Anexo.md)
 3. [Manual de Despliegue/Instalación](Manual_Despliegue)
 4. [Manual de Usuario](Manual_Usuario)
