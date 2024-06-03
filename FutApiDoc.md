@@ -22,7 +22,7 @@
       3. Conclusión
 4. [Plan de trabajo](4_Plan_Trabajo)
 5. [Diseño](5_Diseno)
-   1. Diseño general7
+   1. Diseño general
    2. Diseño detallado de los componentes
 6. [Implantación](6Doc_Implantacion)
 7. [Recursos](7Doc_Recursos)
@@ -42,4 +42,6 @@
    2. DataSet
    3. Angular
 10. [Anexos](10_Anexo)
-    1.  Dataset
+    1.  Creación de los modelos
+    2.  Creación de los componentes
+    3.  Dataset

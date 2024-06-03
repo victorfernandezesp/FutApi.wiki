@@ -1,6 +1,42 @@
 ## 10. Anexos
 
-### 10.1 Dataset
+### 10.1 Creación de los modelos
+
+Para la creación y entrenamiento de los modelos hemos utilizado varias librerías, Pandas que principalmente se usa para leer los datasets y Sklearn.
+## Pasos para la Creación de los Modelos:
+
+1. **Elegir el dataset que vamos a utilizar.**
+2. **Separar el dataset entre los datos de entrenamiento y datos de testing:**
+   - Se sacarían dos CSV, uno con el 80% para entrenar y otro con el 20% para testing aproximadamente.
+3. **Filtrar los datos no numéricos:**
+   - En nuestro caso, elegimos la función de esta forma: ```select_dtypes(include=['number'])``` para eliminar los datos string ya que no se aceptan datos no numéricos.
+4. **Buscar los datos más relevantes para que los utilice el modelo:**
+   - Esto va a depender, entre otras cosas, del número de características de cada registro. En nuestro caso, es de aproximadamente 120 características por registro, lo cual se considera "justo" para modelos de aprendizaje. Por lo tanto, muchas veces debemos usar todos los valores para realizar las predicciones. Esto se realiza con el método ```.corr()```. Luego, creamos un mapa de calor y escogemos las características más relevantes, que normalmente son las que más se acercan a 1, con los siguientes métodos:
+     1. Para el tamaño de la figura: ```plt.figure(figsize=(10, 8))```.
+     2. Crear el mapa de calor: ```sns.heatmap(*variable que calcula la correlación*, annot=True, vmin=*Valor mínimo a mostrar*, vmax=*Valor máximo a mostrar*)```.
+     3. Para mostrarlo: ```plt.show()```.
+5. **Una vez conocidas las características a usar, cargarlas en una variable:**
+   - ```x = datos[['Pos', 'MP', 'Starts', 'Min', '90s']]```.
+6. **Cargar en la variable y el dato a predecir:**
+   - ```y = datos['Goals']```.
+7. **Entrenar con ```train_test_split()```.**
+8. **Elegir parámetros para entrenar:**
+   - **Cumplimentar Javi**
+9. **Crear el modelo:**
+   - ```model = LinearRegression()``` y entrenarlo: ```model.fit(x_train, y_train)```.
+10. **Realizar la predicción:**
+    - ```y_pred = model.predict(x_test)```.
+11. **Calcular el porcentaje de acierto y fallo:**
+    - Para predicciones usaremos el error cuadrático (cuanto más cercano a 0, más preciso será el modelo) y el R2 score (cuanto más cercano al 100, mejor será el modelo).
+    - Para clasificación, se utilizaría la matriz de confusión, centrando la evaluación en la precisión y el f1-score.
+    - En clustering, se utilizaría el coeficiente de silueta (cuanto más cercano a 100, más preciso).
+
+### 10.2 Creación de los componentes
+**Cumpllimentar Victor**
+
+
+
+### 10.3 Dataset
 
 #### Traducción de las 124 columnas del Dataset:
 
