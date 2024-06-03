@@ -38,9 +38,9 @@
    2. Frontend
    3. Conclusión general
 9.  [Referencias / bibliografía](9_Referencias_Bibliografia)
-   1. Formación Matching Learning
-   2. DataSet
-   3. Angular
+       1. Formación Matching Learning
+       2. DataSet
+       3. Angular
 10. [Anexos](10_Anexo)
     1.  Creación de los modelos
     2.  Creación de los componentes
