@@ -31,10 +31,33 @@ Para la creación y entrenamiento de los modelos hemos utilizado varias librerí
     - Para clasificación, se utilizaría la matriz de confusión, centrando la evaluación en la precisión y el f1-score.
     - En clustering, se utilizaría el coeficiente de silueta (cuanto más cercano a 100, más preciso).
 
-### 10.2 Creación de los componentes
-**Cumpllimentar Victor**
+## 10.2 Creación de los Componentes
 
+### Pasos para Crear Servicios, Componentes, Módulos de Enrutamiento y Más en Angular
 
+### 1. Crear un Nuevo Proyecto de Angular
+
+`` ng new nombre-del-proyecto --no-standalone``
+
+### 2. Crear un Nuevo Componente
+Para crear un nuevo componente, se usa el comando `ng generate component nombre` o su alias `ng g c nombre`:
+```ng generate component nombre-del-componente```
+
+### 3. Crear un Nuevo Servicio
+Para crear un nuevo servicio, se usa el comando `ng generate service nombre` o su alias `ng g s nombre`
+```ng generate service nombre-del-servicio```
+
+### 4. Crear un Nuevo Módulo
+Para crear un nuevo módulo, se usa el comando `ng generate module nombre` o su alias `ng g m nombre`:
+```ng generate module nombre-del-modulo```
+
+### 5. Crear un Nuevo Módulo de Enrutamiento
+Para crear un módulo de enrutamiento para un módulo específico, se usa el comando `ng generate module` con la opción `--routing`:
+```ng generate module nombre-del-modulo --routing```
+
+### Estructura del proyecto
+
+En cuanto a la estructura del proyecto se decidió tener la carpeta ``dashboard``, dentro de esta tendremos 3 carpetas para cada tipo de predicción con sus respectivos componentes y páginas. También tendremos la carpeta ``components`` que alberga los menús de navegación, una carpeta para ``interfaces``, una carpeta ``pages`` con Inicio, Documentación y Contacto, la carpeta de ``services`` que contacta con la API y la carpeta ``Shared`` que contiene el formulario que se usa en todos los componentes de predicción, clasificación y clustering.
 
 ### 10.3 Dataset
 
