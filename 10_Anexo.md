@@ -28,20 +28,20 @@ Para la creación y entrenamiento de los modelos hemos utilizado varias librerí
       * n_jobs=None: Número de CPUs a usar (None significa 1, -1 usa todas las CPUs disponibles).
       * positive=False: Restringe los coeficientes para que sean positivos.
    - RandomForestClassifier():
-      * n_estimators: Número de árboles en el bosque (default=100)
-      * criterion: La función para medir la calidad de una división (default="gini")
-      * max_depth: Profundidad máxima de los árboles de decisión (default=None)
-      * min_samples_split: Número mínimo de muestras requeridas para dividir un nodo interno (default=2)
-      * min_samples_leaf: Número mínimo de muestras requeridas para estar en un nodo hoja (default=1)
-      * max_features: Número de características a considerar cuando se busca la mejor división (default="auto")
-      * bootstrap: Indica si se debe utilizar el método de remuestreo bootstrap (default=True)
+      * n_estimators: Número de árboles en el bosque (valor=100)
+      * criterion: La función para medir la calidad de una división (valor="gini")
+      * max_depth: Profundidad máxima de los árboles de decisión (valor=None)
+      * min_samples_split: Número mínimo de muestras requeridas para dividir un nodo interno (valor=2)
+      * min_samples_leaf: Número mínimo de muestras requeridas para estar en un nodo hoja (valor=1)
+      * max_features: Número de características a considerar cuando se busca la mejor división (valor="auto")
+      * bootstrap: Indica si se debe utilizar el método de remuestreo bootstrap (valor=True)
    - KMeans():
       * n_clusters: El número de grupos a generar
-      * init: Método de inicialización de centroides (default='k-means++')
-      * n_init: Número de veces que se ejecutará el algoritmo con diferentes centroides iniciales (default=10)
-      * max_iter: Número máximo de iteraciones para cada ejecución (default=300)
-      * tol: Tolerancia para declarar convergencia (default=1e-4)
-      * random_state: Semilla utilizada por el generador de números aleatorios (default=None)
+      * init: Método de inicialización de centroides (valor='k-means++')
+      * n_init: Número de veces que se ejecutará el algoritmo con diferentes centroides iniciales (valor=10)
+      * max_iter: Número máximo de iteraciones para cada ejecución (valor=300)
+      * tol: Tolerancia para declarar convergencia (valor=1e-4)
+      * random_state: Semilla utilizada por el generador de números aleatorios (valor=None)
     - MLPClassifier():
       * hidden_layer_sizes=(100, 50): Dos capas ocultas con 100 y 50 neuronas respectivamente.
       * activation='relu': Utiliza la función de activación ReLU.
