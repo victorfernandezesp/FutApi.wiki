@@ -21,7 +21,33 @@ Para la creación y entrenamiento de los modelos hemos utilizado varias librerí
    - ```y = datos['Goals']```.
 7. **Entrenar con ```train_test_split()```.**
 8. **Elegir parámetros para entrenar:**
-   - **Cumplimentar Javi**
+   - LinearRegression():
+      * fit_intercept=True: Calcula la ordenada al origen.
+      * normalize='deprecated': Normaliza las variables explicativas (obsoleto desde sklearn 0.24).
+      * copy_X=True: Realiza una copia de X.
+      * n_jobs=None: Número de CPUs a usar (None significa 1, -1 usa todas las CPUs disponibles).
+      * positive=False: Restringe los coeficientes para que sean positivos.
+   - RandomForestClassifier():
+      * n_estimators: Número de árboles en el bosque (default=100)
+      * criterion: La función para medir la calidad de una división (default="gini")
+      * max_depth: Profundidad máxima de los árboles de decisión (default=None)
+      * min_samples_split: Número mínimo de muestras requeridas para dividir un nodo interno (default=2)
+      * min_samples_leaf: Número mínimo de muestras requeridas para estar en un nodo hoja (default=1)
+      * max_features: Número de características a considerar cuando se busca la mejor división (default="auto")
+      * bootstrap: Indica si se debe utilizar el método de remuestreo bootstrap (default=True)
+   - KMeans():
+      * n_clusters: El número de grupos a generar
+      * init: Método de inicialización de centroides (default='k-means++')
+      * n_init: Número de veces que se ejecutará el algoritmo con diferentes centroides iniciales (default=10)
+      * max_iter: Número máximo de iteraciones para cada ejecución (default=300)
+      * tol: Tolerancia para declarar convergencia (default=1e-4)
+      * random_state: Semilla utilizada por el generador de números aleatorios (default=None)
+    - MLPClassifier():
+      * hidden_layer_sizes=(100, 50): Dos capas ocultas con 100 y 50 neuronas respectivamente.
+      * activation='relu': Utiliza la función de activación ReLU.
+      * solver='adam': Usa el algoritmo de optimización Adam.
+      * max_iter=500: Entrena por un máximo de 500 iteraciones.
+      * random_state=42: Semilla aleatoria establecida en 42 para reproducibilidad.
 9. **Crear el modelo:**
    - ```model = LinearRegression()``` y entrenarlo: ```model.fit(x_train, y_train)```.
 10. **Realizar la predicción:**
