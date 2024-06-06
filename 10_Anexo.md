@@ -48,6 +48,13 @@ Para la creación y entrenamiento de los modelos hemos utilizado varias librerí
       * solver='adam': Usa el algoritmo de optimización Adam.
       * max_iter=500: Entrena por un máximo de 500 iteraciones.
       * random_state=42: Semilla aleatoria establecida en 42 para reproducibilidad.
+    - Sequential():
+      * model.add: Añade una capa al modelo secuencial.
+      * Dense(): Crea una capa densa en la red neuronal.
+         + Número de neuronas en la capa.
+         + Función de activación para la capa.
+         + Dimensión de entrada de la capa inicial.
+
 9. **Crear el modelo:**
    - ```model = LinearRegression()``` y entrenarlo: ```model.fit(x_train, y_train)```.
 10. **Realizar la predicción:**
