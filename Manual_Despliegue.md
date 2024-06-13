@@ -43,3 +43,13 @@ Una vez instaladas solo quedaría levantar la web con el siguiente comando:
 ```bash
 ng serve -o
 ```
+
+## Despliegue en Host
+
+* Backend
+
+El backend de nuestra aplicación se encuentra desplegado en una máquina virtual proporcionada por el servidor del I.E.S Gran Capitán. Esta máquina virtual está configurada para manejar las solicitudes y ejecutar los servicios necesarios para el funcionamiento del backend.
+
+* Frontend
+  
+El frontend de nuestra aplicación está alojado en Vercel, una plataforma de despliegue optimizada para aplicaciones web estáticas y dinámicas. Vercel proporciona una integración continua y despliegue automático desde el repositorio del proyecto.
