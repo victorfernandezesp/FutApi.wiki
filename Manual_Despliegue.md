@@ -50,6 +50,18 @@ ng serve -o
 
 El backend de nuestra aplicación se encuentra desplegado en una máquina virtual proporcionada por el servidor del I.E.S Gran Capitán. Esta máquina virtual está configurada para manejar las solicitudes y ejecutar los servicios necesarios para el funcionamiento del backend.
 
+Para el despliegue del backend hemos utilizado ngrok.
+Ngrok es una herramienta que crea tuneles seguros desde un servidor hacia internet.
+En el caso del proyecto, hemos creado un enlace estático que apunta al localhost:5000 de nuestra máquina virtual,
+que es la que usa Flask.
+
+```bash
+ngrok http 5000
+```
+
++ Framework utilizado para nuestra API:
+    * Hemos utilizado Flask sobre otros frameworks para crear APIS en python debido a su simplicidad, flexibilidad y menor sobrecarga. Ofrece un control más granular y es ideal para proyectos más ágiles y personalizados.
+
 * Frontend
   
 El frontend de nuestra aplicación está alojado en Vercel, una plataforma de despliegue optimizada para aplicaciones web estáticas y dinámicas. Vercel proporciona una integración continua y despliegue automático desde el repositorio del proyecto.

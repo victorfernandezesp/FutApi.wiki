@@ -7,7 +7,9 @@ Además, se planea el despliegue de estos modelos utilizando como servicio de la
 ### 2.1 Objetivos:
 
 Los objetivos principales del proyecto integrado son:
-   - Predecir goles, asistencias, promedio de defensas regateados, acciones de creación de gol promedio por partido.
+   - Predecir goles, asistencias, promedio de defensas regateados, acciones de creación de gol promedio por partido, entradas hechas.
+   - Adivinar la posición de un jugador basandose en sus estadisticas.
+   - Mostrar jugadores similares al introducido mediante clustering.
    - Desplegar nuestra API.
    - Desplegar nuestra web.
    - Mostrar procesos de creación de modelos de inteligencia artificial.
