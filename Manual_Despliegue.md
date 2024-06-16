@@ -6,7 +6,7 @@
 
 Instalación de Node versión: v20.11.0
 Instalación de Angular versión: 17.0.0
-Instalación de Python versión: v3.12
+Instalación de Python versión: v3.10
 Instalación de NPM versión: v10.2.4
 OS: win32 x64
 
